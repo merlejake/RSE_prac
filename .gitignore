@@ -1,5 +1,5 @@
-__pychache__/
+__pycache__/
 *.pyc
-.vscode / 
-.DS_store
-Neoland/save.json 
+.vscode/
+.DS_Store
+save.json
