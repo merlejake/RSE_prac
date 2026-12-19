@@ -14,7 +14,7 @@ def MovementGrid(target_x, target_y):
 
 def MovmentHelper(distance,pos_dir,neg_dir):
 	if distance < 0:
-		for i in range(distance):
+		for i in range(distance*-1):
 			move(neg_dir)
 	else:
 		for i in range(distance):
@@ -28,11 +28,4 @@ def HayMovement(world_size):
 	if pos_x == buffer:
 		MovementGrid(0,pos_y+1)
 	else: 
-
-
-
-#Now look at the structure of your two if/else blocks (one for x, one for y). 
-#They repeat the exact same pattern: compute a signed distance, pick a positive or negative direction, take abs(distance) steps.
-
-#How could you extract that repeated axis-stepping logic into a single helper function—say, step_axis(distance, pos_dir, neg_dir)—so
-# MovementGrid doesn't duplicate the loop and sign check twice?
+		MovementGrid(pos_x+1,pos_y)
